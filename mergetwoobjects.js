@@ -1,3 +1,20 @@
+const obj3 = { a: 1, b: 2, c: 3 };
+const obj4 = { b: 2, c: 4, d: 5 };
+
+
+function mergeObjects(obj3,obj4){
+     let result = {};
+
+ for(let key in obj3){
+     result[key] = obj3[key];
+ }
+  for(let key in obj4){
+    result[key] = obj4[key];
+  }
+  return result;
+}
+console.log(mergeObjects(obj3,obj4));
+
 const defaults = {color:'red',size:'medium'};
 const userSettings = {color:"blue",brand:"new"};
 
